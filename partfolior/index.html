@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>IT Xizmatlar Markazi</h1>
+        <p>Website • Bot • Dizayn • Dasturlash</p>
+    </header>
+
+    <section class="services">
+
+        <div class="card">
+            <h2>Website Yasash</h2>
+            <p>Zamonaviy saytlar tayyorlaymiz</p>
+            <button onclick="order('Website')">Zakaz berish</button>
+        </div>
+
+        <div class="card">
+            <h2>Telegram Bot</h2>
+            <p>Biznes uchun botlar yaratamiz</p>
+            <button onclick="order('Bot')">Zakaz berish</button>
+        </div>
+
+        <div class="card">
+            <h2>Dizayn</h2>
+            <p>Logo va banner dizaynlar</p>
+            <button onclick="order('Dizayn')">Zakaz berish</button>
+        </div>
+
+    </section>
+
+    <section class="form">
+        <h2>Zakaz Qoldirish</h2>
+
+        <input type="text" id="name" placeholder="Ismingiz">
+        <textarea id="message" placeholder="Xizmat haqida yozing"></textarea>
+
+        <button onclick="send()">Yuborish</button>
+
+    </section>
+
+
+
+    <script src="style.js"></script>
+</body>
+
+</html>     
